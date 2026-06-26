@@ -1,0 +1,50 @@
+[
+  {
+    "id": "RULE-001",
+    "field": "CaseNumber",
+    "operator": "required",
+    "value": null,
+    "severity": "Error",
+    "message": "Case number is required on every judgment."
+  },
+  {
+    "id": "RULE-002",
+    "field": "Petitioner",
+    "operator": "notEmpty",
+    "value": null,
+    "severity": "Error",
+    "message": "Petitioner name must not be blank."
+  },
+  {
+    "id": "RULE-003",
+    "field": "CaseNumber",
+    "operator": "regexMatch",
+    "value": "^\\d{2}[A-Z]{2}\\d{6}$",
+    "severity": "Warning",
+    "message": "Case number does not match expected format (e.g. 24FL123456)."
+  },
+  {
+    "id": "RULE-004",
+    "field": "SeparationDate",
+    "operator": "dateBefore",
+    "value": "MarriageDate",
+    "severity": "Error",
+    "message": "Separation date cannot be before marriage date."
+  },
+  {
+    "id": "RULE-005",
+    "field": "ChildSupportFlag",
+    "operator": "crossField",
+    "value": "NumberOfChildren > 0 => ChildSupportFlag == true",
+    "severity": "Warning",
+    "message": "Children are listed but child support checkbox is not checked — verify with clerk."
+  },
+  {
+    "id": "RULE-006",
+    "field": "FeeWaiverFlag",
+    "operator": "equals",
+    "value": "true",
+    "severity": "Info",
+    "message": "Fee waiver is flagged — ensure JC Form FL-336 is attached."
+  }
+]

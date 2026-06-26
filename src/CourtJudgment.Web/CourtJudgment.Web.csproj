@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\CourtJudgment.Domain\CourtJudgment.Domain.csproj" />
+    <ProjectReference Include="..\CourtJudgment.Pipeline\CourtJudgment.Pipeline.csproj" />
+    <ProjectReference Include="..\CourtJudgment.Reporting\CourtJudgment.Reporting.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>

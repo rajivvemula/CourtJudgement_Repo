@@ -1,0 +1,11 @@
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Domain\bin\Debug\net9.0\CourtJudgment.Domain.deps.json
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Domain\bin\Debug\net9.0\CourtJudgment.Domain.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Domain\bin\Debug\net9.0\CourtJudgment.Domain.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Domain\obj\Debug\net9.0\CourtJudgment.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Domain\obj\Debug\net9.0\CourtJudgment.Domain.AssemblyInfoInputs.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Domain\obj\Debug\net9.0\CourtJudgment.Domain.AssemblyInfo.cs
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Domain\obj\Debug\net9.0\CourtJudgment.Domain.csproj.CoreCompileInputs.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Domain\obj\Debug\net9.0\CourtJudgment.Domain.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Domain\obj\Debug\net9.0\refint\CourtJudgment.Domain.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Domain\obj\Debug\net9.0\CourtJudgment.Domain.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Domain\obj\Debug\net9.0\ref\CourtJudgment.Domain.dll

@@ -1,0 +1,102 @@
+{
+  "schemaId": "fl180",
+  "displayName": "FL-180 Judgment (Family Law)",
+  "fields": [
+    {
+      "name": "CaseNumber",
+      "acroFieldName": "FL-180[0].Page1[0].P1Caption[0].Subform1[0].CaseNumber[0].CaseNumber[0]",
+      "ocrHint": "Case No",
+      "extractionMode": "AcroForm",
+      "required": true,
+      "description": "Court case identifier, e.g. 24FL123456"
+    },
+    {
+      "name": "Petitioner",
+      "acroFieldName": "FL-180[0].Page1[0].P1Caption[0].TitlePartyName[0].Party1[0]",
+      "ocrHint": "PETITIONER",
+      "extractionMode": "OcrWithFallback",
+      "required": true,
+      "description": "Full name of the petitioner (filing party)"
+    },
+    {
+      "name": "Respondent",
+      "acroFieldName": "FL-180[0].Page1[0].P1Caption[0].TitlePartyName[0].Party2[0]",
+      "ocrHint": "RESPONDENT",
+      "extractionMode": "OcrWithFallback",
+      "required": true,
+      "description": "Full name of the respondent (other party)"
+    },
+    {
+      "name": "MarriageDate",
+      "acroFieldName": "FL-180[0].Page1[0].List1[0].LI1[0].FillText1[0]",
+      "ocrHint": "Date marital or domestic partnership status ends",
+      "extractionMode": "AcroForm",
+      "required": false,
+      "description": "Date the marriage began (MM/DD/YYYY)"
+    },
+    {
+      "name": "SeparationDate",
+      "acroFieldName": "FL-180[0].Page1[0].List1[0].LI1[0].DatePartnersSeparated_dt[0]",
+      "ocrHint": "Date of separation",
+      "extractionMode": "AcroForm",
+      "required": false,
+      "description": "Date of legal separation (MM/DD/YYYY)"
+    },
+    {
+      "name": "NumberOfChildren",
+      "acroFieldName": "FL-180[0].Page1[0].List3[0].FillText1[0]",
+      "ocrHint": "Children",
+      "extractionMode": "AcroForm",
+      "required": false,
+      "description": "Count of minor children involved"
+    },
+    {
+      "name": "ChildSupportFlag",
+      "acroFieldName": "FL-180[0].Page1[0].List4[0].LI1[0].List1[0].LI1[0].CheckBox03[0]",
+      "ocrHint": "Child Support addressed",
+      "extractionMode": "AcroForm",
+      "required": false,
+      "description": "Checkbox: child support terms included in judgment"
+    },
+    {
+      "name": "SpousalSupportFlag",
+      "acroFieldName": "FL-180[0].Page2[0].List4[0].LI1[0].RB2Choices[0]",
+      "ocrHint": "Spousal Support addressed",
+      "extractionMode": "AcroForm",
+      "required": false,
+      "description": "Checkbox: spousal support addressed as to both parties"
+    },
+    {
+      "name": "ServiceDate",
+      "acroFieldName": "FL-180[0].Page2[0].List5[0].LI1[0].DateofHearing_dt[0]",
+      "ocrHint": "Service date",
+      "extractionMode": "AcroForm",
+      "required": false,
+      "description": "Date respondent was served with process"
+    },
+    {
+      "name": "ResponseDate",
+      "acroFieldName": "FL-180[0].Page2[0].NoticeSub[0].SigDate[0]",
+      "ocrHint": "Response date",
+      "extractionMode": "AcroForm",
+      "required": false,
+      "description": "Date respondent filed a response"
+    },
+    {
+      "name": "FeeWaiverFlag",
+      "acroFieldName": "FL-180[0].Page2[0].NoticeSub[0].RB2Choice2[0]",
+      "ocrHint": "Fee Waiver",
+      "extractionMode": "AcroForm",
+      "required": false,
+      "description": "Checkbox: fee waiver granted for petitioner or respondent"
+    },
+    {
+      "name": "RetirementFlag",
+      "acroFieldName": "FL-180[0].Page2[0].List4[0].LI6[0].limited[0]",
+      "ocrHint": "Retirement addressed in Judgment",
+      "extractionMode": "AcroForm",
+      "required": false,
+      "description": "Checkbox: retirement / community property addressed"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "_comment": "Stub fixture for StubExtractor. Mimics a filled FL-180 Judgment form. Replace with real extracted values once sample PDFs are available.",
+  "fields": {
+    "CaseNumber": "",
+    "Petitioner": "Maria Garcia",
+    "Respondent": "Carlos Garcia",
+    "MarriageDate": "03/10/2005",
+    "SeparationDate": "01/15/2024",
+    "NumberOfChildren": "3",
+    "ChildSupportFlag": "false",
+    "SpousalSupportFlag": "true",
+    "ServiceDate": "02/01/2024",
+    "ResponseDate": "02/20/2024",
+    "FeeWaiverFlag": "true",
+    "RetirementFlag": "false"
+  }
+}

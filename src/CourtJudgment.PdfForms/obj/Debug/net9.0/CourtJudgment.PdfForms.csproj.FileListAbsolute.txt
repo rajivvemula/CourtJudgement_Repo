@@ -1,0 +1,15 @@
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\obj\Debug\net9.0\CourtJudgment.PdfForms.csproj.AssemblyReference.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\obj\Debug\net9.0\CourtJudgment.PdfForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\obj\Debug\net9.0\CourtJudgment.PdfForms.AssemblyInfoInputs.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\obj\Debug\net9.0\CourtJudgment.PdfForms.AssemblyInfo.cs
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\obj\Debug\net9.0\CourtJudgment.PdfForms.csproj.CoreCompileInputs.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\bin\Debug\net9.0\CourtJudgment.PdfForms.deps.json
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\bin\Debug\net9.0\CourtJudgment.PdfForms.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\bin\Debug\net9.0\CourtJudgment.PdfForms.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\bin\Debug\net9.0\CourtJudgment.Domain.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\bin\Debug\net9.0\CourtJudgment.Domain.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\obj\Debug\net9.0\CourtJud.0B82E155.Up2Date
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\obj\Debug\net9.0\CourtJudgment.PdfForms.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\obj\Debug\net9.0\refint\CourtJudgment.PdfForms.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\obj\Debug\net9.0\CourtJudgment.PdfForms.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.PdfForms\obj\Debug\net9.0\ref\CourtJudgment.PdfForms.dll

@@ -1,0 +1,15 @@
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\bin\Debug\net9.0\CourtJudgment.Cms.deps.json
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\bin\Debug\net9.0\CourtJudgment.Cms.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\bin\Debug\net9.0\CourtJudgment.Cms.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\bin\Debug\net9.0\CourtJudgment.Domain.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\bin\Debug\net9.0\CourtJudgment.Domain.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\obj\Debug\net9.0\CourtJudgment.Cms.csproj.AssemblyReference.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\obj\Debug\net9.0\CourtJudgment.Cms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\obj\Debug\net9.0\CourtJudgment.Cms.AssemblyInfoInputs.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\obj\Debug\net9.0\CourtJudgment.Cms.AssemblyInfo.cs
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\obj\Debug\net9.0\CourtJudgment.Cms.csproj.CoreCompileInputs.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\obj\Debug\net9.0\CourtJud.CE4F89B9.Up2Date
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\obj\Debug\net9.0\CourtJudgment.Cms.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\obj\Debug\net9.0\refint\CourtJudgment.Cms.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\obj\Debug\net9.0\CourtJudgment.Cms.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Cms\obj\Debug\net9.0\ref\CourtJudgment.Cms.dll

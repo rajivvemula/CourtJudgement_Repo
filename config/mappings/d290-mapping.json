@@ -1,0 +1,68 @@
+{
+  "sourceSchemaId": "fl180",
+  "targetForm": "D-290",
+  "sections": [
+    {
+      "section": "Children",
+      "lines": [
+        {
+          "lineId": "children_yes_no",
+          "label": "Children? Yes / No",
+          "sourceField": "NumberOfChildren",
+          "transform": "greaterThanZero"
+        },
+        {
+          "lineId": "child_support_addressed",
+          "label": "Child Support addressed",
+          "sourceField": "ChildSupportFlag",
+          "transform": "passthrough"
+        }
+      ]
+    },
+    {
+      "section": "OtherIssues",
+      "lines": [
+        {
+          "lineId": "spousal_support_addressed",
+          "label": "Spousal Support addressed as to both parties",
+          "sourceField": "SpousalSupportFlag",
+          "transform": "passthrough"
+        },
+        {
+          "lineId": "retirement_addressed",
+          "label": "Retirement addressed in Judgment (10+ year marriage)",
+          "sourceField": "RetirementFlag",
+          "transform": "passthrough"
+        }
+      ]
+    },
+    {
+      "section": "JurisdictionAndDisclosure",
+      "lines": [
+        {
+          "lineId": "service_date",
+          "label": "Service date",
+          "sourceField": "ServiceDate",
+          "transform": "passthrough"
+        },
+        {
+          "lineId": "response_date",
+          "label": "Response date",
+          "sourceField": "ResponseDate",
+          "transform": "passthrough"
+        }
+      ]
+    },
+    {
+      "section": "FeeWaivers",
+      "lines": [
+        {
+          "lineId": "fee_waiver",
+          "label": "Fee Waiver",
+          "sourceField": "FeeWaiverFlag",
+          "transform": "passthrough"
+        }
+      ]
+    }
+  ]
+}

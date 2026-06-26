@@ -1,0 +1,17 @@
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\obj\Debug\net9.0\CourtJudgment.Extraction.csproj.AssemblyReference.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\obj\Debug\net9.0\CourtJudgment.Extraction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\obj\Debug\net9.0\CourtJudgment.Extraction.AssemblyInfoInputs.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\obj\Debug\net9.0\CourtJudgment.Extraction.AssemblyInfo.cs
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\obj\Debug\net9.0\CourtJudgment.Extraction.csproj.CoreCompileInputs.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\bin\Debug\net9.0\CourtJudgment.Extraction.deps.json
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\bin\Debug\net9.0\CourtJudgment.Extraction.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\bin\Debug\net9.0\CourtJudgment.Extraction.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\bin\Debug\net9.0\CourtJudgment.Domain.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\bin\Debug\net9.0\CourtJudgment.PdfForms.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\bin\Debug\net9.0\CourtJudgment.Domain.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\bin\Debug\net9.0\CourtJudgment.PdfForms.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\obj\Debug\net9.0\CourtJud.DD8A89C6.Up2Date
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\obj\Debug\net9.0\CourtJudgment.Extraction.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\obj\Debug\net9.0\refint\CourtJudgment.Extraction.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\obj\Debug\net9.0\CourtJudgment.Extraction.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Extraction\obj\Debug\net9.0\ref\CourtJudgment.Extraction.dll

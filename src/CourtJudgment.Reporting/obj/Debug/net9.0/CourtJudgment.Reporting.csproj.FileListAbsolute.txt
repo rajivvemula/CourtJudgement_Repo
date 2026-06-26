@@ -1,0 +1,17 @@
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\bin\Debug\net9.0\CourtJudgment.Reporting.deps.json
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\bin\Debug\net9.0\CourtJudgment.Reporting.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\bin\Debug\net9.0\CourtJudgment.Reporting.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\bin\Debug\net9.0\CourtJudgment.Domain.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\bin\Debug\net9.0\CourtJudgment.PdfForms.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\bin\Debug\net9.0\CourtJudgment.Domain.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\bin\Debug\net9.0\CourtJudgment.PdfForms.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\obj\Debug\net9.0\CourtJudgment.Reporting.csproj.AssemblyReference.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\obj\Debug\net9.0\CourtJudgment.Reporting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\obj\Debug\net9.0\CourtJudgment.Reporting.AssemblyInfoInputs.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\obj\Debug\net9.0\CourtJudgment.Reporting.AssemblyInfo.cs
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\obj\Debug\net9.0\CourtJudgment.Reporting.csproj.CoreCompileInputs.cache
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\obj\Debug\net9.0\CourtJud.9F735454.Up2Date
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\obj\Debug\net9.0\CourtJudgment.Reporting.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\obj\Debug\net9.0\refint\CourtJudgment.Reporting.dll
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\obj\Debug\net9.0\CourtJudgment.Reporting.pdb
+C:\Users\rvemula\Desktop\CourtJudgement_Repo\src\CourtJudgment.Reporting\obj\Debug\net9.0\ref\CourtJudgment.Reporting.dll
